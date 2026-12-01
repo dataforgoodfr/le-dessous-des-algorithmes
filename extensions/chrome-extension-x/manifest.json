@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "X For You Why",
+  "version": "0.1.0",
+  "description": "Hoverable why-info on X For You posts (injectionType, following, engagement).",
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

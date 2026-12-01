@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Bluesky ChronoFair Why",
+  "version": "0.1.0",
+  "description": "Adds a hoverable why-info icon on Bluesky feed posts (ChronoFair / feedContext).",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://bsky.app/*",
+    "https://bsky.social/*",
+    "https://public.api.bsky.app/*",
+    "https://*.bsky.network/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://bsky.app/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://bsky.app/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

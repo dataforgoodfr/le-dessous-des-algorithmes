@@ -1,0 +1,49 @@
+.x-why-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-left: 4px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  border: 1px solid rgb(29, 155, 240);
+  color: rgb(29, 155, 240);
+  background: rgba(29, 155, 240, 0.12);
+  font: 700 12px/1 system-ui, -apple-system, sans-serif;
+  cursor: help;
+  user-select: none;
+  position: relative;
+  z-index: 30;
+  padding: 0;
+  vertical-align: middle;
+}
+
+.x-why-icon:hover,
+.x-why-icon:focus-visible {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Fixed to body so X feed stacking/overflow cannot clip it */
+.x-why-tooltip {
+  position: fixed;
+  min-width: 240px;
+  max-width: 340px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #1a1a1a;
+  color: #f4f4f4;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  font: 12px/1.45 system-ui, -apple-system, sans-serif;
+  white-space: pre-wrap;
+  text-align: left;
+  pointer-events: none;
+  z-index: 2147483647;
+}
+
+.x-why-tooltip[hidden] {
+  display: none !important;
+}

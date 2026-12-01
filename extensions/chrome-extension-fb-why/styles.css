@@ -1,0 +1,82 @@
+.fb-why-panel {
+  position: fixed;
+  top: 72px;
+  right: 16px;
+  z-index: 2147483646;
+  width: 320px;
+  max-height: calc(100vh - 96px);
+  overflow: auto;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(15, 20, 25, 0.95);
+  color: #e7e9ea;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  font: 12px/1.4 system-ui, -apple-system, sans-serif;
+}
+
+.fb-why-fetch {
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  background: #1d9bf0;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fb-why-fetch:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.fb-why-status {
+  margin: 8px 0 0;
+  color: #1d9bf0;
+  font-weight: 600;
+  min-height: 1.2em;
+}
+
+.fb-why-list {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.fb-why-list li {
+  margin-bottom: 10px;
+}
+
+.fb-why-empty {
+  list-style: none;
+  margin-left: -18px;
+  color: #8b98a5;
+  font-size: 11px;
+}
+
+.fb-why-item-head {
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.fb-why-item-head .tag {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #8b98a5;
+}
+
+.fb-why-text {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 8px;
+  padding: 6px 8px;
+  font: 11px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #d7dbe0;
+}

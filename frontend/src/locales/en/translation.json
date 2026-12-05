@@ -12,10 +12,20 @@
     { "href": "#chronofair", "label": "Demonstration" }
   ],
   "footer": {
-    "mention": "A Data for Good × Tournesol project",
-    "links": [
-      { "href": "https://tournesol.app", "label": "Tournesol", "external": true },
-      { "href": "https://dataforgood.fr", "label": "Data for Good", "external": true }
+    "newTab": "opens in a new tab",
+    "socialLabel": "{{partner}} on {{network}}",
+    "networks": {
+      "bluesky": "Bluesky",
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube",
+      "instagram": "Instagram"
+    },
+	"links" : [
+      { "href" : "#", "label" : "Legal notices" },
+      { "href" : "#", "label" : "Contact" },
+      { "href" : "#", "label" : "Source code" }
     ]
-  }
+  },
+  "socialsLabel": "{{partner}} social networks",
+  "linksLabel": "Footer links"
 }

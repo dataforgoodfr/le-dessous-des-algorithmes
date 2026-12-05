@@ -1,0 +1,40 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 0.7rem;
+  margin-left: -3px;
+  gap: var(--space-s);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.logo {
+  height: 32px;
+  width: auto;
+}
+
+.name {
+  font-size: var(--font-size-l);
+  font-weight: 500;
+}
+
+.external {
+  flex-shrink: 0;
+  opacity: 0.7;
+  transition: transform var(--transition);
+}
+
+.root:hover .name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.root:hover .external {
+  transform: translate(2px, -2px);
+}
+
+.root:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 4px;
+  border-radius: var(--radius);
+}

@@ -1,0 +1,10 @@
+.root {
+  font: inherit;
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+.primary { background: var(--color-primary); color: var(--color-text); }
+.secondary { background: transparent; border-color: var(--color-text); color: var(--color-text); }

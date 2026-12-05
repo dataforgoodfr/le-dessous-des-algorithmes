@@ -1,0 +1,12 @@
+.root {
+  list-style: none;
+}
+
+.link {
+  font-size: 0.875rem;
+  color: var(--color-text);
+}
+
+.link:hover {
+  color: var(--color-accent);
+}

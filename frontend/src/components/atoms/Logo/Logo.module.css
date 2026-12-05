@@ -1,0 +1,5 @@
+.root {
+  display: block;
+  flex-shrink: 0;
+  fill: var(--color-accent);
+}

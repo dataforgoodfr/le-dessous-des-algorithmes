@@ -1,0 +1,14 @@
+@import "./tokens.css";
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--header-height); }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--font-size-m);
+  line-height: var(--line-height);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+img { max-width: 100%; display: block; }
+h1, h2, h3, h4 { font-family: var(--font-heading); line-height: 1.2; margin: 0; }

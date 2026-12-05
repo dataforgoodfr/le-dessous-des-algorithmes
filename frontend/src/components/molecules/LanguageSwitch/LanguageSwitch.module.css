@@ -1,0 +1,15 @@
+.root {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+  font-size: var(--font-size-s);
+}
+
+.label {
+  color: var(--color-text);
+}
+
+.active {
+  color: var(--color-accent);
+  font-weight: var(--font-weight-bold);
+}

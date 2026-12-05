@@ -1,0 +1,3 @@
+.root { background: var(--color-surface); padding: var(--space-xl) var(--space-m); }
+.inner { max-width: var(--content-width); margin: 0 auto; display: grid; gap: var(--space-m); }
+.links { display: flex; flex-wrap: wrap; gap: var(--space-l); list-style: none; margin: 0; padding: 0; }

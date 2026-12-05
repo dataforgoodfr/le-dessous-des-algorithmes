@@ -1,0 +1,83 @@
+/* ==========================================================================
+   Design - Le Dessous des Algorithmes
+   Source : Outline > Design > Charte graphique (couleurs du site Tournesol)
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------------
+     1. PALETTE - valeurs brutes de la charte.
+        Ne pas les utiliser directement dans les composants.
+     -------------------------------------------------------------------- */
+  --palette-blue: #1282b2;                     /* Main blue */
+  --palette-yellow: #ffc800;                   /* Main yellow */
+  --palette-black: #1d1a14;                    /* Black */
+  --palette-white: #fafafa;                    /* White */
+  --palette-grey: #bdbdbd;                     /* Grey */
+  --palette-green: #218a2a;                    /* Green */
+  --palette-brown: #776115;                    /* Brown */
+  --palette-black-text: #383530;               /* Black text */
+  --palette-light-grey: #f5f5f5;               /* Light grey */
+  --palette-light-blue: rgb(18 130 178 / 0.5); /* Main blue à 50 % */
+  --palette-light-yellow: rgb(255 200 0 / 0.2);/* Main yellow à 20 % */
+
+  /* --------------------------------------------------------------------
+     2. SÉMANTIQUE - rôles utilisés dans les composants.
+        Pour changer la charte, on ne touche qu'ici.
+     -------------------------------------------------------------------- */
+  /* Fonds */
+  --color-background: var(--palette-white);
+  --color-surface: var(--palette-light-grey);     /* sections alternées, footer */
+  --color-surface-accent: var(--palette-light-yellow);
+  --color-inverse: var(--palette-black);          /* fond sombre éventuel */
+
+  /* Texte */
+  --color-text: var(--palette-black-text);
+  --color-text-strong: var(--palette-black);      /* titres */
+  --color-text-muted: var(--palette-brown);
+  --color-text-inverse: var(--palette-white);
+
+  /* Marque & actions */
+  --color-primary: var(--palette-yellow);         /* CTA, accents */
+  --color-on-primary: var(--palette-black);       /* texte sur jaune */
+  --color-secondary: var(--palette-blue);
+  --color-on-secondary: var(--palette-white);
+  --color-link: var(--palette-blue);
+  --color-link-hover: var(--palette-brown);
+  --color-focus: var(--palette-blue);
+
+  /* Bordures */
+  --color-border: var(--palette-grey);
+  --color-border-subtle: var(--palette-light-grey);
+
+  /*  Switch */
+  --color-accent:var(--palette-green);
+
+  /* --------------------------------------------------------------------
+     3. TYPOGRAPHIE - police pas encore choisie (« Police ? » dans la charte)
+     -------------------------------------------------------------------- */
+  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: var(--font-body);
+  --font-size-s: 0.875rem;
+  --font-size-m: 1rem;
+  --font-size-l: 1.25rem;
+  --font-size-xl: 2rem;
+  --font-size-xxl: 3rem;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --line-height: 1.6;
+
+  /* --------------------------------------------------------------------
+     4. ESPACEMENTS & DIVERS
+     -------------------------------------------------------------------- */
+  --space-xs: 0.25rem;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --space-xl: 4rem;
+
+  --radius: 8px;
+  --content-width: 1100px;
+  --container-width: 1440px;
+  --header-height: 96px;
+  --transition: 200ms ease;
+}

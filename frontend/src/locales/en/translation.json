@@ -1,0 +1,21 @@
+{
+  "header": {
+    "siteName": "Behind the Algorithms",
+    "navLabel": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "View site in English"
+  },
+  "navigation": [
+    { "href": "#legislation", "label": "Legislation" },
+    { "href": "#cas-concrets", "label": "Case studies" },
+    { "href": "#chronofair", "label": "Demonstration" }
+  ],
+  "footer": {
+    "mention": "A Data for Good × Tournesol project",
+    "links": [
+      { "href": "https://tournesol.app", "label": "Tournesol", "external": true },
+      { "href": "https://dataforgood.fr", "label": "Data for Good", "external": true }
+    ]
+  }
+}

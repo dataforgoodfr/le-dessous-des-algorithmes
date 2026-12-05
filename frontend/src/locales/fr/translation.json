@@ -1,0 +1,21 @@
+{
+  "header": {
+    "siteName": "Le dessous des algorithmes",
+    "navLabel": "Navigation principale",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "switchLanguage": "Afficher le site en anglais"
+  },
+  "navigation": [
+    { "href": "#legislation", "label": "Législation" },
+    { "href": "#cas-concrets", "label": "Cas concrets" },
+    { "href": "#chronofair", "label": "Démonstration" }
+  ],
+  "footer": {
+    "mention": "Un projet Data for Good × Tournesol",
+    "links": [
+      { "href": "https://tournesol.app", "label": "Tournesol", "external": true },
+      { "href": "https://dataforgood.fr", "label": "Data for Good", "external": true }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 import Switch from "../../atoms/Switch";
 import styles from "./LanguageSwitch.module.css";
 
-export default function LanguageSwitch({ lang, onChange }) {
+export default function LanguageSwitch({ lang, onChange, label }) {
   const isEn = lang === "en";
 
   return (
@@ -10,7 +10,7 @@ export default function LanguageSwitch({ lang, onChange }) {
       <Switch
         checked={isEn}
         onChange={(checked) => onChange(checked ? "en" : "fr")}
-        label="Afficher le site en anglais"
+        label={label}
       />
       <span className={isEn ? styles.active : styles.label}>EN</span>
     </div>

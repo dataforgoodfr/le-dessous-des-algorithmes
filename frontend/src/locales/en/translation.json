@@ -7,9 +7,9 @@
     "switchLanguage": "View site in English"
   },
   "navigation": [
-    { "href": "#legislation", "label": "Legislation" },
-    { "href": "#cas-concrets", "label": "Case studies" },
-    { "href": "#chronofair", "label": "Demonstration" }
+    { "href": "#comprendre", "label": "Understand" },
+    { "href": "#enjeux", "label": "Explore the issues" },
+    { "href": "#a-propos", "label": "About" }
   ],
   "footer": {
     "newTab": "opens in a new tab",

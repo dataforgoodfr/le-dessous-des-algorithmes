@@ -3,10 +3,28 @@
 }
 
 .link {
+  display: inline-flex;
+  flex-direction: column;
   font-size: 0.875rem;
   color: var(--color-text);
+  transition: color var(--transition);
+}
+
+.link::after {
+  content: attr(data-label);
+  font-weight: var(--font-weight-bold);
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  user-select: none;
+  pointer-events: none;
 }
 
 .link:hover {
-  color: var(--color-accent);
+  color: var(--color-text-strong);
+}
+
+.active {
+  color: var(--color-text-strong);
+  font-weight: var(--font-weight-bold);
 }

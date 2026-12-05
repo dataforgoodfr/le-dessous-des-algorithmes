@@ -7,9 +7,9 @@
     "switchLanguage": "Afficher le site en anglais"
   },
   "navigation": [
-    { "href": "#legislation", "label": "Législation" },
-    { "href": "#cas-concrets", "label": "Cas concrets" },
-    { "href": "#chronofair", "label": "Démonstration" }
+    { "href": "#comprendre", "label": "Comprendre" },
+    { "href": "#enjeux", "label": "Explorer les enjeux" },
+    { "href": "#a-propos", "label": "À propos" }
   ],
   "footer": {
 	"newTab": "s'ouvre dans un nouvel onglet",

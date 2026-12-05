@@ -1,6 +1,4 @@
 .root {
-  --padding-x: 5rem;
-
   background: var(--color-surface);
   padding: var(--space-xl) 0;
 }
@@ -8,7 +6,7 @@
 .inner {
   max-width: var(--container-width);
   margin: 0 auto;
-  padding: 0 var(--padding-x);
+  padding: 0 var(--page-padding-x);
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 15rem)) 1fr;
   gap: var(--space-l);
@@ -62,7 +60,6 @@
 /* Mobile */
 @media (max-width: 768px) {
   .root {
-    --padding-x: 1rem;
     padding: var(--space-l) 0;
   }
 

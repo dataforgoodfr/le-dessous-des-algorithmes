@@ -1,0 +1,15 @@
+.root {
+  min-height: 80vh;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: var(--space-xl) var(--page-padding-x);
+  border-top: 1px dashed var(--color-border);
+}
+
+.title {
+  font-size: var(--font-size-xl);
+}
+
+.note {
+  color: var(--color-text-muted);
+}

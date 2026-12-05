@@ -4,10 +4,23 @@
   gap: var(--space-m);
   color: var(--color-text);
   text-decoration: none;
+  min-width: 0;
 }
 
 .name {
   font-size: 1.75rem;
-  font-weight: var(--font-weight-regular);
+  font-weight: var(--font-weight-medium);
   white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .root {
+    gap: var(--space-s);
+  }
+
+  .name {
+    font-size: 1rem;
+    white-space: normal;
+    line-height: 1.2;
+  }
 }

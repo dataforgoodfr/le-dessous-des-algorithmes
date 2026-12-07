@@ -1,0 +1,45 @@
+name: Extension E2E
+
+on:
+  workflow_dispatch:
+
+jobs:
+  e2e-chrome:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: extensions/algo-extension
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 11
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: extensions/algo-extension/pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build Chrome extension
+        run: pnpm build:chrome
+
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Run Playwright tests
+        run: pnpm exec playwright test
+
+      - name: Upload Playwright artifacts on failure
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-results
+          path: |
+            extensions/algo-extension/test-results
+            extensions/algo-extension/playwright-report
+          if-no-files-found: ignore

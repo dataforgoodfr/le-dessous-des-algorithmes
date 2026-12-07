@@ -1,0 +1,47 @@
+name: Extension Package
+
+on:
+  workflow_dispatch:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: extensions/algo-extension
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 11
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: extensions/algo-extension/pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build Chrome and Firefox extensions
+        run: pnpm build
+
+      - name: Zip Chrome extension
+        run: mkdir -p dist/zip && (cd dist/chrome && zip -qr ../zip/chrome.zip .)
+
+      - name: Zip Firefox extension
+        run: mkdir -p dist/zip && (cd dist/firefox && zip -qr ../zip/firefox.zip .)
+
+      - name: Upload Chrome artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: algo-extension-chrome
+          path: extensions/algo-extension/dist/zip/chrome.zip
+
+      - name: Upload Firefox artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: algo-extension-firefox
+          path: extensions/algo-extension/dist/zip/firefox.zip
